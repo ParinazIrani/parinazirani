@@ -1,6 +1,6 @@
 # ✨ About Me:
 ## Hey there! 👋
-### I'm Parinaz Irani<br><br>💼 **Open to work:** full-time, internships, freelance, or fun projects<br><br>🎯 **My goal:** to learn every programming language out there (sounds boring, but it's fun!)<br><br>🤖 **Currently:** trying to figure out if AI is really taking our jobs...<br>
+### I'm Parinaz Irani<br>💼 **Open to work:** full-time, internships, freelance, or fun projects<br>🎯 **My goal:** to learn every programming language out there (sounds boring, but it's fun!)<br>🤖 **Currently:** trying to figure out if AI is really taking our jobs...<br>
 
 
 ## 🌐 Socials:
@@ -15,8 +15,3 @@
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
-
----
-[![](https://komarev.com/ghpvc/?username=ParinazIrani&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
