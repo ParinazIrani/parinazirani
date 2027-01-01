@@ -17,5 +17,5 @@
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
 
-![Profile Views](https://komarev.com)
+![](https://komarev.com/ghpvc/?username=ParinazIrani)
 
