@@ -1,5 +1,5 @@
 # 💫 About Me:
-## Hey there! 👋 I'm Parinaz Irani<br><br>💼 **Open to work:** full-time, internships, freelance, or fun projects<br><br>🎯 **My goal:** to learn every programming language out there (sounds boring, but it's fun!)<br><br>🤖 **Currently:** trying to figure out if AI is really taking our jobs...<br>
+## Hey there! 👋 ###I'm Parinaz Irani<br><br>💼 **Open to work:** full-time, internships, freelance, or fun projects<br><br>🎯 **My goal:** to learn every programming language out there (sounds boring, but it's fun!)<br><br>🤖 **Currently:** trying to figure out if AI is really taking our jobs...<br>
 
 
 ## 🌐 Socials:
